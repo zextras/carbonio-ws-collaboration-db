@@ -1,3 +1,9 @@
+## [0.6.50](https://github.com/zextras/carbonio-ws-collaboration-db/compare/v0.6.49...v0.6.50) (2026-11-30)
+
+### Bug Fixes
+
+* [CO-4921] render the service-discover hcl from a packaged template ([#123](https://github.com/zextras/carbonio-ws-collaboration-db/issues/123)) ([f9df4ea](https://github.com/zextras/carbonio-ws-collaboration-db/commit/f9df4eac2272d5a24f6200f3b9ae9cc812c75672))
+
 ## [0.6.49](https://github.com/zextras/carbonio-ws-collaboration-db/compare/v0.6.48...v0.6.49) (2026-11-26)
 
 ## [0.6.48](https://github.com/zextras/carbonio-ws-collaboration-db/compare/v0.6.47...v0.6.48) (2026-11-24)
