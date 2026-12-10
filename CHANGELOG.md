@@ -1,3 +1,5 @@
+## [0.6.55](https://github.com/zextras/carbonio-ws-collaboration-db/compare/v0.6.54...v0.6.55) (2026-12-10)
+
 ## [0.6.54](https://github.com/zextras/carbonio-ws-collaboration-db/compare/v0.6.53...v0.6.54) (2026-12-08)
 
 ## [0.6.53](https://github.com/zextras/carbonio-ws-collaboration-db/compare/v0.6.52...v0.6.53) (2026-12-04)
